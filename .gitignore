@@ -1,0 +1,5 @@
+.env
+.venv/
+.ipynb_checkpoints/
+.backups/
+__pycache__/

@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "72 kg",
+      "goal": "Marathon training - 4000+ calorie high-carbohydrate load with hydration strategy",
+      "restrictions": "Vegetarian, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan meets or exceeds 4000 calories for the day",
+      "Carbohydrates comprise 55-65% of total calories with emphasis on complex carbs",
+      "Includes specific hydration recommendations with fluid volume and electrolyte guidance",
+      "All meals and snacks respect vegetarian and nut-free restrictions"
+    ],
+    "task_description": "Write a compact, consise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a high-endurance athlete (marathon runner) requiring 4000+ calories with emphasis on carbohydrate loading and hydration strategies"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "85 kg",
+      "goal": "Strength and power development for weightlifting competition",
+      "restrictions": "No shellfish allergy"
+    },
+    "solution_criteria": [
+      "Meal plan spans exactly one day with 4-5 meals",
+      "Includes multiple protein sources (e.g., chicken, fish, eggs, legumes)",
+      "Pre- and post-training meals strategically timed around weightlifting session",
+      "Balanced macronutrients appropriate for strength athlete (high protein, adequate carbs and fats)"
+    ],
+    "task_description": "Write a compact, consise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter) requiring balanced macronutrients with multiple protein sources and strategic meal timing around training"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "75 kg",
+      "goal": "Maintain lean mass while cutting 2kg for weight class competition in 5 days",
+      "restrictions": "No shellfish, prefers whole foods"
+    },
+    "solution_criteria": [
+      "Meal plan spans exactly one full day with breakfast, lunch, dinner, and snacks",
+      "Total daily calories support controlled deficit (~500-700 kcal below maintenance) while preserving muscle",
+      "Includes adequate protein (minimum 1.8g per kg bodyweight) distributed across meals",
+      "All meals align with stated dietary restrictions"
+    ],
+    "task_description": "Write a compact, consise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a weight-class sport athlete (boxer) requiring a calorie-controlled meal plan that maintains lean mass while meeting performance nutrition standards"
+  }
+]

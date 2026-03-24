@@ -1,0 +1,65 @@
+[
+  {
+    "output": "# Marathon Training Meal Plan (Vegetarian, Nut-Free)\n\n## Daily Calorie Target: 4,000 calories\n**Macros:** Carbs 550g (55%) | Protein 120g (12%) | Fat 110g (33%)\n\n---\n\n## BREAKFAST (7:00 AM) - 900 calories\n- Oatmeal: 100g dry \u2192 350 cal | 13g protein | 60g carbs\n- Banana: 200g \u2192 180 cal | 2g protein | 46g carbs\n- Whole milk: 250ml \u2192 160 cal | 8g protein | 12g carbs\n- Honey: 30g \u2192 90 cal | 0g protein | 24g carbs\n- Olive oil: 10ml \u2192 90 cal | 0g protein | 0g carbs\n- Cinnamon: 5g \u2192 0 cal\n\n**Total: 870 cal | 23g protein | 142g carbs | 10g fat**\n\n---\n\n## MID-MORNING SNACK (10:00 AM) - 450 calories\n- White bread: 100g \u2192 270 cal | 8g protein | 54g carbs\n- Peanut butter: *restricted - substitute:*\n- Tahini: 30g \u2192 180 cal | 5g protein | 6g carbs\n- Banana: 100g \u2192 90 cal | 1g protein | 23g carbs\n\n**Total: 450 cal | 14g protein | 83g carbs | 18g fat**\n\n---\n\n## LUNCH (1:00 PM) - 1,000 calories\n- Brown rice: 150g cooked \u2192 390 cal | 9g protein | 86g carbs\n- Lentils: 150g cooked \u2192 240 cal | 18g protein | 44g carbs\n- Chickpeas: 100g cooked \u2192 210 cal | 11g protein | 35g carbs\n- Olive oil (cooking): 15ml \u2192 135 cal | 0g protein | 0g carbs\n- Spinach: 100g \u2192 23 cal | 3g protein | 4g carbs\n- Tomato: 150g \u2192 27 cal | 1g protein | 6g carbs\n- Salt, garlic: 0 cal\n\n**Total: 1,025 cal | 42g protein | 175g carbs | 18g fat**\n\n---\n\n## PRE-RUN SNACK (3:00 PM) - 550 calories\n- Bagel (white): 100g \u2192 270 cal | 9g protein | 53g carbs\n- Jam: 40g \u2192 120 cal | 0g protein | 31g carbs\n- Banana: 100g \u2192 90 cal | 1g protein | 23g carbs\n- Sports drink (6% carbs): 500ml \u2192 120 cal | 0g protein | 30g carbs\n\n**Total: 600 cal | 10g protein | 137g carbs | 1g fat**\n\n---\n\n## DINNER (7:00 PM) - 1,000 calories\n- Whole wheat pasta: 150g cooked \u2192 370 cal | 13g protein | 75g carbs\n- Tofu: 200g \u2192 180 cal | 22g protein | 4g carbs\n- Olive oil: 20ml \u2192 180 cal | 0g protein | 0g carbs\n- Broccoli: 150g \u2192 50 cal | 5g protein | 10g carbs\n- Carrot: 100g \u2192 41 cal | 1g protein | 10g carbs\n- Garlic, herbs: 0 cal\n\n**Total: 821 cal | 41g protein | 99g carbs | 36g fat**\n\n---\n\n## EVENING SNACK (9:30 PM) - 250 calories\n- Greek yogurt (0% fat): 200g \u2192 130 cal | 23g protein | 9g carbs\n- Granola (nut-free):",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "72 kg",
+        "goal": "Marathon training - 4000+ calorie high-carbohydrate load with hydration strategy",
+        "restrictions": "Vegetarian, no nuts"
+      },
+      "solution_criteria": [
+        "Meal plan meets or exceeds 4000 calories for the day",
+        "Carbohydrates comprise 55-65% of total calories with emphasis on complex carbs",
+        "Includes specific hydration recommendations with fluid volume and electrolyte guidance",
+        "All meals and snacks respect vegetarian and nut-free restrictions"
+      ],
+      "task_description": "Write a compact, consise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a high-endurance athlete (marathon runner) requiring 4000+ calories with emphasis on carbohydrate loading and hydration strategies"
+    },
+    "score": 4,
+    "reasoning": "The solution demonstrates strong structural organization and successfully navigates dietary restrictions. However, it fails to fully meet the secondary criteria due to incomplete caloric content (incomplete evening snack entry), marginal carbohydrate percentage shortfall, and critically inadequate hydration strategy. The task explicitly requires 'hydration strategy with fluid volume and electrolyte guidance,' yet the solution provides minimal hydration information. The incomplete final snack entry suggests the solution was cut off mid-composition, preventing full evaluation of whether the 4,000 calorie target could have been met."
+  },
+  {
+    "output": "# Nutrition Plan for Weightlifting Competition\n\n## Daily Calorie Target: 3,000-3,200 calories\n**Rationale:** For 85kg athlete focused on strength/power, this supports muscle growth and training intensity.\n\n---\n\n## Macronutrient Targets\n- **Protein:** 170g (2.0g per kg bodyweight)\n- **Carbohydrates:** 390g (4.6g per kg)\n- **Fat:** 85g (1.0g per kg)\n\n---\n\n## Daily Meal Plan\n\n### Breakfast (7:00 AM) - 650 calories\n- Oatmeal: 100g dry\n- Whole eggs: 3 large\n- Banana: 150g\n- Honey: 20g\n- Whole milk: 200ml\n\n*Macro: 22g protein | 85g carbs | 18g fat*\n\n---\n\n### Snack 1 (10:00 AM) - 350 calories\n- Greek yogurt: 200g\n- Granola: 40g\n- Berries (frozen): 80g\n- Almonds: 25g\n\n*Macro: 20g protein | 38g carbs | 12g fat*\n\n---\n\n### Lunch (1:00 PM) - 750 calories\n- Chicken breast: 200g (cooked)\n- White rice: 200g (cooked)\n- Olive oil: 15ml\n- Broccoli: 150g\n\n*Macro: 50g protein | 75g carbs | 18g fat*\n\n---\n\n### Snack 2 (4:00 PM) - 400 calories\n- Whole wheat bread: 80g (2 slices)\n- Peanut butter: 35g\n- Apple: 200g\n\n*Macro: 15g protein | 45g carbs | 14g fat*\n\n---\n\n### Pre-Workout (5:30 PM) - 300 calories\n- White rice cakes: 50g\n- Honey: 30g\n- Whey protein powder: 30g\n\n*Macro: 25g protein | 50g carbs | 1g fat*\n\n---\n\n### Dinner (8:00 PM) - 750 calories\n- Lean ground beef (93/7): 200g\n- Sweet potato: 250g (cooked)\n- Spinach: 100g\n- Coconut oil: 10ml\n\n*Macro: 38g protein | 72g carbs | 22g fat*\n\n---\n\n## Summary\n- **Total Protein:** 170g \u2713\n- **Total Carbs:** 365g \u2713\n- **Total Fat:** 85g \u2713\n- **Total Calories:** 3,200\n\n---\n\n## Key Recommendations\n1. **Timing:** Eat carbs + protein around workouts (Snack 2 + Pre-workout)\n2. **Hydration:** 3-4 liters water daily minimum\n3. **Adjustment:** Add 200-300 calories if not gaining 0.5kg/week\n4. **Flexibility:** Swap chicken for turkey/beef; rice for pasta/potatoes; adjust portions based on training intensity",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "85 kg",
+        "goal": "Strength and power development for weightlifting competition",
+        "restrictions": "No shellfish allergy"
+      },
+      "solution_criteria": [
+        "Meal plan spans exactly one day with 4-5 meals",
+        "Includes multiple protein sources (e.g., chicken, fish, eggs, legumes)",
+        "Pre- and post-training meals strategically timed around weightlifting session",
+        "Balanced macronutrients appropriate for strength athlete (high protein, adequate carbs and fats)"
+      ],
+      "task_description": "Write a compact, consise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a strength/power athlete (weightlifter) requiring balanced macronutrients with multiple protein sources and strategic meal timing around training"
+    },
+    "score": 7,
+    "reasoning": "The solution comprehensively addresses all mandatory requirements with precise caloric totals, detailed macronutrient breakdowns, and specific meal timing. However, it violates the secondary criterion of '4-5 meals' by providing 6 distinct eating occasions. While the nutritional content is excellent for a weightlifting athlete, the meal structure deviates from the specified format. The lack of fish as a protein source represents a missed opportunity for variety, though this is a minor issue given the adequate protein diversity present."
+  },
+  {
+    "output": "# 5-Day Cutting Plan for Weight Class Competition\n\n## Daily Target: 2,400 calories (deficit to lose ~400g/day)\n- **Protein: 150g** (preserve lean mass)\n- **Fat: 65g** (hormonal health)\n- **Carbs: 290g** (training performance)\n\n---\n\n## Daily Meal Schedule\n\n### **Breakfast (7:00 AM) - 550 cal**\n- Oatmeal: 60g dry\n- Whole milk: 200ml\n- Banana: 100g\n- Honey: 15g\n- *P: 15g | F: 8g | C: 95g*\n\n### **Mid-Morning Snack (10:30 AM) - 180 cal**\n- Greek yogurt (plain): 150g\n- Granola: 30g\n- Berries: 80g\n- *P: 18g | F: 3g | C: 22g*\n\n### **Lunch (1:00 PM) - 600 cal**\n- Chicken breast (skinless): 180g\n- Brown rice: 150g cooked\n- Broccoli: 150g\n- Olive oil: 8g\n- *P: 50g | F: 12g | C: 65g*\n\n### **Pre-Workout Snack (4:00 PM) - 200 cal**\n- White rice cakes: 50g\n- Almond butter: 20g\n- Apple: 150g\n- *P: 8g | F: 9g | C: 25g*\n\n### **Dinner (7:00 PM) - 700 cal**\n- Lean ground beef (95/5): 160g\n- Sweet potato: 200g\n- Green beans: 150g\n- Avocado: 50g\n- *P: 45g | F: 25g | C: 70g*\n\n### **Evening (if needed) - 170 cal**\n- Casein protein powder: 30g mixed in water\n- *P: 25g | F: 2g | C: 2g*\n\n---\n\n## Hydration & Minerals\n- Water: **3-4 liters/day**\n- Last 2 days: Reduce sodium slightly, increase potassium (potatoes, bananas, spinach)\n\n## Notes\n- **Weigh-in day**: Light breakfast only, minimal water 2 hours before\n- Training: Keep intensity moderate; avoid excessive cardio (preserves muscle)\n- Adjust portions if weight loss exceeds 500g/day (add carbs)",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "75 kg",
+        "goal": "Maintain lean mass while cutting 2kg for weight class competition in 5 days",
+        "restrictions": "No shellfish, prefers whole foods"
+      },
+      "solution_criteria": [
+        "Meal plan spans exactly one full day with breakfast, lunch, dinner, and snacks",
+        "Total daily calories support controlled deficit (~500-700 kcal below maintenance) while preserving muscle",
+        "Includes adequate protein (minimum 1.8g per kg bodyweight) distributed across meals",
+        "All meals align with stated dietary restrictions"
+      ],
+      "task_description": "Write a compact, consise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a weight-class sport athlete (boxer) requiring a calorie-controlled meal plan that maintains lean mass while meeting performance nutrition standards"
+    },
+    "score": 7,
+    "reasoning": "The solution successfully delivers all three mandatory requirements with clear formatting and appropriate detail. The 150g protein exceeds the 135g minimum (1.8g/kg), macros are explicitly stated for each meal and daily totals, and all foods align with restrictions. However, the solution exceeds the task scope by framing a 5-day plan when only 1 day was requested, and the caloric deficit may be too aggressive for safe muscle preservation. The weigh-in day guidance also introduces potentially counterproductive advice. Despite these issues, the core deliverable (1-day meal plan) meets all stated criteria."
+  }
+]
